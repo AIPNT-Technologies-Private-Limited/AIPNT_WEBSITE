@@ -101,6 +101,20 @@ export default function Footer() {
             </div>
           </div>
 
+          <div className="contact-item office-address-item">
+            <FaMapMarkerAlt className="contact-icon" />
+            <div className="contact-text">
+              <strong>US Regional Office</strong>
+              <p style={{ marginTop: "4px" }}>
+                543 Maple Dr,
+                <br />
+                Streamwood, IL 60107,
+                <br />
+                USA
+              </p>
+            </div>
+          </div>
+
           <div className="contact-item">
             <FaPhoneAlt className="contact-icon highlight" />
             <div className="contact-text">
