@@ -247,6 +247,16 @@ export default function ContactPage() {
                   </div>
                 </div>
 
+                <div className={styles.infoItem}>
+                  <div className={styles.iconWrap}>
+                    <FaMapMarkerAlt />
+                  </div>
+                  <div>
+                    <h3>US Regional Office</h3>
+                    <p>543 Maple Dr, Streamwood, IL 60107, USA.</p>
+                  </div>
+                </div>
+
                 {/* <div className={styles.infoItem}>
                   <div className={styles.iconWrap}>
                     <FaMapMarkerAlt />
